@@ -1,0 +1,13 @@
+LP has 6 rows; 20 cols; 40 nonzeros
+Coefficient ranges:
+  Matrix  [1e+00, 1e+00]
+  Cost    [1e+02, 3e+02]
+  Bound   [1e+02, 2e+02]
+  RHS     [1e+02, 2e+02]
+Presolving model
+6 rows, 20 cols, 40 nonzeros 0s
+Initial sweep removes 0 + 1 = 1 / 20 empty + fixed columns
+Problem status detected on presolve: Infeasible
+Model status        : Infeasible
+Objective value     :  0.0000000000e+00
+HiGHS run time      :          0.00

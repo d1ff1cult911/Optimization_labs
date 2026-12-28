@@ -1,0 +1,22 @@
+LP has 13 rows; 20 cols; 60 nonzeros
+Coefficient ranges:
+  Matrix  [5e-02, 1e+00]
+  Cost    [7e+00, 6e+01]
+  Bound   [7e+01, 9e+01]
+  RHS     [7e+01, 2e+02]
+Presolving model
+13 rows, 20 cols, 60 nonzeros 0s
+13 rows, 20 cols, 60 nonzeros 0s
+Presolve reductions: rows 13(-0); columns 20(-0); nonzeros 60(-0) - Not reduced
+Presolve reductions: rows 13(-0); columns 20(-0); nonzeros 60(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Choosing to use dual simplex solver
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 4(277.2) 0.0s
+         15     1.8913333453e+04 0.0s
+Model status        : Infeasible
+Simplex   iterations: 15
+Objective value     :  1.8913277667e+04
+P-D objective error :  1.4747507390e-06
+HiGHS run time      :          0.00

@@ -1,0 +1,13 @@
+LP has 264 rows; 144 cols; 708 nonzeros
+Coefficient ranges:
+  Matrix  [1e+00, 3e+02]
+  Cost    [1e+03, 6e+05]
+  Bound   [1e+00, 3e+02]
+  RHS     [1e+00, 1e+03]
+Presolving model
+264 rows, 144 cols, 708 nonzeros 0s
+Initial sweep identifies 0 + 0 + 50 = 50 / 264 empty + singleton + redundant rows
+Problem status detected on presolve: Infeasible
+Model status        : Infeasible
+Objective value     :  0.0000000000e+00
+HiGHS run time      :          0.00

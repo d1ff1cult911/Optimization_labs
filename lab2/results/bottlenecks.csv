@@ -1,0 +1,2 @@
+src,dst,cost,cap,flow,util,reduced_cost
+A,C,162,120,120.0,1.0,-13.0

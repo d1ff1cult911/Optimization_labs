@@ -1,0 +1,5 @@
+scenario,status,cost_thous_rub,delta_pct
+base,Optimal,13420.560587558684,0.0
+deficit,Optimal,13423.271897967355,0.02020266136411042
+stress,Optimal,16155.946099941104,20.3820510666165
+extreme,Infeasible,,

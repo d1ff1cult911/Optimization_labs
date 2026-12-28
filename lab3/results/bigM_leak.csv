@@ -1,0 +1,11 @@
+M,presolve,status,u,p,cost
+400,choose,Optimal,1,400,690000.0
+10000,choose,Optimal,1,400,690000.0
+1e+06,choose,Optimal,1,400,690000.0
+1e+09,choose,Optimal,1,400,690000.0
+1e+12,choose,Optimal,1,400,690000.0
+400,off,Optimal,1,400,690000.0
+10000,off,Optimal,1,400,690000.0
+1e+06,off,Optimal,1,400,690000.0
+1e+09,off,Optimal,4e-07,400,600000.0
+1e+12,off,Optimal,4e-10,400,600000.0

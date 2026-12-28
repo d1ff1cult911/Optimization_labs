@@ -1,0 +1,5 @@
+scenario,status,cost,delta_pct,shortfall,transport_cost,unmet_teu
+base,Optimal,90347.0,0.0,,,
+arc_failure,Infeasible,,,"{""F"": 18.0}",106613.0,18.0
+demand_up20,Optimal,122047.0,35.08694256588487,,,
+stress_both,Infeasible,,,"{""F"": 50.0}",126187.0,50.0
